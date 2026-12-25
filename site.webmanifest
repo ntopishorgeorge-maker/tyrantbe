@@ -1,0 +1,13 @@
+{
+  "name": "Atelier Archive",
+  "short_name": "Atelier",
+  "description": "Private Digital Wardrobe & Automated Styling Engine",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#141413",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,103 @@
+function createGarmentSvgDataUri({ bg, silhouettePath, accentPath, stroke = '#141413' }) {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800"><rect width="600" height="800" fill="${bg}"/><g stroke="${stroke}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${silhouettePath}</g>${accentPath ? `<g stroke="${stroke}" stroke-width="1.4" opacity="0.55" fill="none">${accentPath}</g>` : ''}</svg>`;
+  return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+}
+
+export const SAMPLE_CAPSULE = [
+  {
+    id: 'sample-1', name: 'Double-Faced Cashmere Overcoat', category: 'Outerwear',
+    primaryColor: { hex: '#B99268', family: 'Camel', temp: 'Warm' },
+    secondaryColor: { hex: '#3A281E', family: 'Espresso', temp: 'Warm' },
+    colorTemp: 'Warm', material: 'Cashmere', weight: 'Heavyweight / Structured',
+    season: 'Autumn/Winter', occasion: 'Smart Casual', wearCount: 14, isSample: true, createdAt: Date.now() - 1200000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#EFECE6', silhouettePath: '<path d="M225 145 L265 130 L300 175 L335 130 L375 145 L445 185 L470 540 L425 545 L408 265 L408 665 L192 665 L192 265 L175 545 L130 540 L155 185 Z" fill="#B99268"/>', accentPath: '<path d="M265 130 L300 285 L335 130 M300 285 L300 665"/>' }),
+  },
+  {
+    id: 'sample-2', name: 'Structured Virgin Wool Blazer', category: 'Outerwear',
+    primaryColor: { hex: '#141413', family: 'Obsidian', temp: 'Neutral' },
+    secondaryColor: { hex: '#3B3B39', family: 'Charcoal', temp: 'Cool' },
+    colorTemp: 'Neutral', material: 'Wool', weight: 'Heavyweight / Structured',
+    season: 'All-Season', occasion: 'Formal / Evening', wearCount: 19, isSample: true, createdAt: Date.now() - 1100000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#ECE8E0', stroke: '#B89F7D', silhouettePath: '<path d="M220 165 L265 150 L300 215 L335 150 L380 165 L440 205 L455 510 L412 515 L396 275 L396 555 L204 555 L204 275 L188 515 L145 510 L160 205 Z" fill="#1C1C1A"/>', accentPath: '<path d="M265 150 L300 330 L335 150"/>' }),
+  },
+  {
+    id: 'sample-3', name: 'Fine-Gauge Silk Crewneck Knit', category: 'Tops',
+    primaryColor: { hex: '#F4F1EA', family: 'Alabaster', temp: 'Neutral' },
+    secondaryColor: { hex: '#E3DAC9', family: 'Ecru', temp: 'Warm' },
+    colorTemp: 'Neutral', material: 'Silk', weight: 'Lightweight',
+    season: 'All-Season', occasion: 'Smart Casual', wearCount: 24, isSample: true, createdAt: Date.now() - 1000000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#E8E3D9', silhouettePath: '<path d="M235 175 Q300 205 365 175 L435 215 L455 495 L412 500 L392 275 L392 545 L208 545 L208 275 L188 500 L145 495 L165 215 Z" fill="#FAF8F3"/>' }),
+  },
+  {
+    id: 'sample-4', name: 'Relaxed Tuscan Linen Shirt', category: 'Tops',
+    primaryColor: { hex: '#E3DAC9', family: 'Ecru', temp: 'Warm' },
+    secondaryColor: { hex: '#CBB89D', family: 'Champagne', temp: 'Warm' },
+    colorTemp: 'Warm', material: 'Linen', weight: 'Featherlight / Sheer',
+    season: 'Spring/Summer', occasion: 'Resort', wearCount: 11, isSample: true, createdAt: Date.now() - 900000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#EFECE6', silhouettePath: '<path d="M245 160 L300 185 L355 160 L435 205 L455 490 L412 495 L394 270 L394 565 L206 565 L206 270 L188 495 L145 490 L165 205 Z" fill="#E3DAC9"/>' }),
+  },
+  {
+    id: 'sample-5', name: 'Merino Mock-Neck Sweater', category: 'Tops',
+    primaryColor: { hex: '#535843', family: 'Olive', temp: 'Warm' },
+    secondaryColor: { hex: '#3B3B39', family: 'Charcoal', temp: 'Cool' },
+    colorTemp: 'Warm', material: 'Wool', weight: 'Mid-weight',
+    season: 'Autumn/Winter', occasion: 'Casual', wearCount: 16, isSample: true, createdAt: Date.now() - 800000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#ECE8E0', silhouettePath: '<path d="M255 145 L345 145 L352 175 L435 215 L455 505 L412 510 L392 275 L392 550 L208 550 L208 275 L188 510 L145 505 L165 215 L248 175 Z" fill="#535843"/>' }),
+  },
+  {
+    id: 'sample-6', name: 'High-Waist Pleated Barathea Trousers', category: 'Bottoms',
+    primaryColor: { hex: '#141413', family: 'Obsidian', temp: 'Neutral' },
+    secondaryColor: { hex: '#3B3B39', family: 'Charcoal', temp: 'Cool' },
+    colorTemp: 'Neutral', material: 'Wool', weight: 'Mid-weight',
+    season: 'All-Season', occasion: 'Formal / Evening', wearCount: 28, isSample: true, createdAt: Date.now() - 700000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#ECE8E0', stroke: '#B89F7D', silhouettePath: '<path d="M215 145 L385 145 L408 675 L322 675 L300 325 L278 675 L192 675 Z" fill="#181817"/>' }),
+  },
+  {
+    id: 'sample-7', name: 'Wide-Leg Raw Selvedge Denim', category: 'Bottoms',
+    primaryColor: { hex: '#1E2A3A', family: 'Navy', temp: 'Cool' },
+    secondaryColor: { hex: '#646D75', family: 'Slate', temp: 'Cool' },
+    colorTemp: 'Cool', material: 'Denim', weight: 'Heavyweight / Structured',
+    season: 'All-Season', occasion: 'Casual', wearCount: 22, isSample: true, createdAt: Date.now() - 600000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#EFECE6', stroke: '#B89F7D', silhouettePath: '<path d="M220 150 L380 150 L402 670 L320 670 L300 320 L280 670 L198 670 Z" fill="#1E2A3A"/>' }),
+  },
+  {
+    id: 'sample-8', name: 'Drawstring Habotai Silk Trousers', category: 'Bottoms',
+    primaryColor: { hex: '#CBB89D', family: 'Champagne', temp: 'Warm' },
+    secondaryColor: { hex: '#F4F1EA', family: 'Alabaster', temp: 'Neutral' },
+    colorTemp: 'Warm', material: 'Silk', weight: 'Featherlight / Sheer',
+    season: 'Spring/Summer', occasion: 'Resort', wearCount: 9, isSample: true, createdAt: Date.now() - 500000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#E8E3D9', silhouettePath: '<path d="M222 155 L378 155 L412 665 L322 665 L300 330 L278 665 L188 665 Z" fill="#D5C4AC"/>' }),
+  },
+  {
+    id: 'sample-9', name: 'Sculpted Calfskin Chelsea Boots', category: 'Footwear',
+    primaryColor: { hex: '#3A281E', family: 'Espresso', temp: 'Warm' },
+    secondaryColor: { hex: '#141413', family: 'Obsidian', temp: 'Neutral' },
+    colorTemp: 'Warm', material: 'Leather', weight: 'Heavyweight / Structured',
+    season: 'Autumn/Winter', occasion: 'Smart Casual', wearCount: 21, isSample: true, createdAt: Date.now() - 400000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#EFECE6', stroke: '#B89F7D', silhouettePath: '<path d="M210 240 L315 240 L325 435 Q395 455 435 510 L435 545 L200 545 L200 505 L210 505 Z" fill="#3A281E"/>' }),
+  },
+  {
+    id: 'sample-10', name: 'Intrecciato Woven Leather Loafers', category: 'Footwear',
+    primaryColor: { hex: '#141413', family: 'Obsidian', temp: 'Neutral' },
+    secondaryColor: { hex: '#B99268', family: 'Camel', temp: 'Warm' },
+    colorTemp: 'Neutral', material: 'Leather', weight: 'Mid-weight',
+    season: 'All-Season', occasion: 'Formal / Evening', wearCount: 26, isSample: true, createdAt: Date.now() - 300000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#ECE8E0', stroke: '#B89F7D', silhouettePath: '<path d="M180 390 L265 375 Q325 425 435 455 L440 495 L175 495 L175 465 L180 465 Z" fill="#181817"/>' }),
+  },
+  {
+    id: 'sample-11', name: 'Brushed Cashmere Fedora', category: 'Headwear',
+    primaryColor: { hex: '#3B3B39', family: 'Charcoal', temp: 'Cool' },
+    secondaryColor: { hex: '#141413', family: 'Obsidian', temp: 'Neutral' },
+    colorTemp: 'Cool', material: 'Cashmere', weight: 'Mid-weight',
+    season: 'Autumn/Winter', occasion: 'Smart Casual', wearCount: 7, isSample: true, createdAt: Date.now() - 200000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#EFECE6', stroke: '#B89F7D', silhouettePath: '<path d="M215 395 L235 285 Q300 265 365 285 L385 395 Z" fill="#3B3B39"/><ellipse cx="300" cy="402" rx="165" ry="26" fill="#2E2E2C"/>' }),
+  },
+  {
+    id: 'sample-12', name: 'Draped Bias-Cut Satin Slip Dress', category: 'Dresses/One-Piece',
+    primaryColor: { hex: '#5C232A', family: 'Bordeaux', temp: 'Warm' },
+    secondaryColor: { hex: '#3A281E', family: 'Espresso', temp: 'Warm' },
+    colorTemp: 'Warm', material: 'Silk', weight: 'Featherlight / Sheer',
+    season: 'All-Season', occasion: 'Formal / Evening', wearCount: 8, isSample: true, createdAt: Date.now() - 100000,
+    imageUrl: createGarmentSvgDataUri({ bg: '#ECE8E0', stroke: '#CBB89D', silhouettePath: '<path d="M245 145 L245 215 M355 145 L355 215 M235 215 Q300 245 365 215 L385 335 L415 665 L185 665 L215 335 Z" fill="#5C232A"/>' }),
+  },
+];
